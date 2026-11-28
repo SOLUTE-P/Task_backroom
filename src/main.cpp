@@ -1,7 +1,5 @@
-// 后室 Backrooms —— 计算机图形图像处理上机作业
-// 技术栈: C++ / OpenGL 3.3 Core / GLFW / GLAD / GLM
-// 说明: 顶点/片元着色器为独立 .vert/.frag 文件, 运行时从磁盘读取编译;
-//       所有几何与纹理均由代码运行时生成, 无外部图片/模型/音频。
+// 后室 Backrooms 
+
 #include <glad/glad.h>
 #include <GLFW/glfw3.h>
 #include <glm/glm.hpp>
