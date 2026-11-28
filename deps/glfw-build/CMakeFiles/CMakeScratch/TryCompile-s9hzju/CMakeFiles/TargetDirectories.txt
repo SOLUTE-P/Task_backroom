@@ -1,0 +1,3 @@
+D:/Documents/qwen-agent/wwHHWFDxqF/default/deps/glfw-build/CMakeFiles/CMakeScratch/TryCompile-s9hzju/CMakeFiles/cmTC_9569b.dir
+D:/Documents/qwen-agent/wwHHWFDxqF/default/deps/glfw-build/CMakeFiles/CMakeScratch/TryCompile-s9hzju/CMakeFiles/edit_cache.dir
+D:/Documents/qwen-agent/wwHHWFDxqF/default/deps/glfw-build/CMakeFiles/CMakeScratch/TryCompile-s9hzju/CMakeFiles/rebuild_cache.dir
